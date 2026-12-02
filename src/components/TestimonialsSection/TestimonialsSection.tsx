@@ -10,11 +10,11 @@ const TestimonialsSection = () => {
       image: "/images/testimonials/mahdi-bakhtiari.jpg",
     },
     {
-      name: "Mohadese Omidvar",
+      name: "Romina Rezaei",
       role: "Research & Engineering Collaborator",
       content:
         "Adel takes a precise and responsible approach to research, literature analysis, and AI-driven solutions. His consistency, documentation skills, and strong attention to result quality make research collaboration structured and productive.",
-      image: "/images/testimonials/mohadese-omidvar.jpg",
+      image: "/images/testimonials/romina-rezaei.jpg",
     },
     {
       name: "Morteza Zakeri",
